@@ -29,3 +29,10 @@ for codigo, datos in usuarios.items():
     print(f"  Email: {datos['email']}")
     print(f"  Teléfono: {datos['telefono']}")
     print("..............................................")
+
+codigos_usuarios = list(usuarios.keys())
+cod_afortunado = random.choice(codigos_usuarios)
+afortunado = usuarios[cod_afortunado]["nome"]
+
+print("------------------------")
+print(f"O usuario chamado {afortunado} foi o afortunado")
